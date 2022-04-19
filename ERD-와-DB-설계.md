@@ -1,6 +1,7 @@
 ### ERD 
-![image](https://user-images.githubusercontent.com/91416897/163907439-1838a051-d208-4301-80cb-4ecf16c000f0.png)
+![image](https://user-images.githubusercontent.com/91416897/163910270-d6b93b57-309b-4d47-9f8e-2f7a2796dcd7.png)
 
 ### DB 테이블 설계
-![sidedish](https://user-images.githubusercontent.com/91416897/163907555-bb56c4d7-aeee-451a-91e8-ebe458b98b4b.png)
+
+![sidedish (1)](https://user-images.githubusercontent.com/91416897/163910335-ca75167c-29b6-4aa8-8a54-849edf096594.png)
 
