@@ -45,7 +45,7 @@
   "discription" : "감질맛 나는 매콤한 양념",
   "price" : 15800,
   "discount_price" : 12640
-  "event" : ["런칭특가"]
+  "events" : ["런칭특가"]
 },
 {
   "id" : 3,
@@ -54,7 +54,7 @@
   "discription" : "촉촉하게 벤 양념이 일품",
   "price" : 28000,
   "discount_price" : 26010
-  "event" : ["이벤트특가", "런칭특가"]
+  "events" : ["이벤트특가", "런칭특가"]
 },
 {
   "id" : 4,
@@ -63,7 +63,7 @@
   "discription" : "쫀득한 식감이 일품",
   "price" : 14900,
   "discount_price" : null
-  "event" : []
+  "events" : []
 },
 ]
 ```
@@ -91,7 +91,7 @@ TBD
   "price" : 15800,
   "discount_price" : 12640
   "event" : ["런칭특가"]
-  "reserves" : 126,
+  "point" : 126,
   "deliveryInfo" : ["서울 경기 새벽 배송", "전국 택배 배송"],
   "deliveryCost" : 2500
 }
@@ -117,7 +117,7 @@ TBD
 ```json
 {
   "id" : 1,
-  "amount" : 10
+  "purchaseAmount" : 10
 }
 ```
 
