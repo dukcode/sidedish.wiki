@@ -11,3 +11,5 @@
 </details>
 
 ## 수정할 방향
+![3-1](https://user-images.githubusercontent.com/91416897/164617155-e18f79c1-9c0d-4bfc-8faa-81edcca2b04d.png)
+![4-1](https://user-images.githubusercontent.com/91416897/164617340-1fb92d49-f00f-4456-8771-4d6a0ed65b67.png)
