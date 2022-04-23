@@ -62,7 +62,7 @@
   "imageUrl" : "https://recipe1.ezmember.co.kr/cache/data/goods/19/10/43/1000003443/1000003443_detail_08.jpg",
   "discription" : "쫀득한 식감이 일품",
   "price" : 14900,
-  "discount_price" : null
+  "discount_price" : 14900
   "events" : []
 },
 ]
@@ -87,13 +87,14 @@ TBD
   "name" : "오리 주물럭_반조리",
   "imageUrls" : ["https://recipe1.ezmember.co.kr/cache/data/goods/19/10/43/1000003443/1000003443_detail_08.jpg",
                  "https://recipe1.ezmember.co.kr/cache/data/goods/19/10/43/1000003443/1000003443_detail_08.jpg"],
-  "discription" : "감질맛 나는 매콤한 양념",
+  "description" : "감질맛 나는 매콤한 양념",
   "price" : 15800,
   "discount_price" : 12640
   "event" : ["런칭특가"]
   "point" : 126,
   "deliveryInfo" : ["서울 경기 새벽 배송", "전국 택배 배송"],
-  "deliveryCost" : 2500
+  "deliveryCost" : 2500,
+  "deliveryFreeCost" : 40000
 }
 ```
 
@@ -117,7 +118,7 @@ TBD
 ```json
 {
   "id" : 1,
-  "purchaseAmount" : 10
+  "remainStock" : 10
 }
 ```
 
