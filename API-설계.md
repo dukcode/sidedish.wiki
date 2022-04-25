@@ -42,7 +42,7 @@
   "id" : 1,
   "name" : "오리 주물럭_반조리",
   "imageUrl" : "https://recipe1.ezmember.co.kr/cache/data/goods/19/10/43/1000003443/1000003443_detail_08.jpg",
-  "discription" : "감질맛 나는 매콤한 양념",
+  "description" : "감질맛 나는 매콤한 양념",
   "price" : 15800,
   "discount_price" : 12640
   "events" : ["런칭특가"]
@@ -51,7 +51,7 @@
   "id" : 3,
   "name" : "소갈비찜",
   "imageUrl" : "https://recipe1.ezmember.co.kr/cache/data/goods/19/10/43/1000003443/1000003443_detail_08.jpg",
-  "discription" : "촉촉하게 벤 양념이 일품",
+  "description" : "촉촉하게 벤 양념이 일품",
   "price" : 28000,
   "discount_price" : 26010
   "events" : ["이벤트특가", "런칭특가"]
@@ -60,7 +60,7 @@
   "id" : 4,
   "name" : "간장 코다리조림",
   "imageUrl" : "https://recipe1.ezmember.co.kr/cache/data/goods/19/10/43/1000003443/1000003443_detail_08.jpg",
-  "discription" : "쫀득한 식감이 일품",
+  "description" : "쫀득한 식감이 일품",
   "price" : 14900,
   "discount_price" : 14900
   "events" : []
