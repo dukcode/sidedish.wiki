@@ -1,6 +1,10 @@
 ### API 문서
 http://3.38.240.18:8080/swagger-ui/index.html
 
+#### Swagger 사용법
+- 각 API에 대하여, `Try it out` 을 클릭해 테스트 데이터를 입력 한 후 `Execute` 를 실행하면 실행 결과를 확인 할 수 있습니다!!
+
+
 ### 배포 URL
 http://3.38.240.18:8080/
 
